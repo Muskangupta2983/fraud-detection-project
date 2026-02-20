@@ -1,0 +1,9 @@
+Metric,Value
+Precision,0.9846
+Recall,0.8533
+F1-Score,0.9143
+ROC-AUC,0.9747
+Threshold,0.60
+Total Transactions,12000
+Fraud Transactions,351
+Fraud Rate %,2.93%
